@@ -79,8 +79,6 @@ export function PackageCard({ pkg, delayMs = 0 }: PackageCardProps) {
           )}
         </div>
 
-        <p className="mt-4 text-sm leading-relaxed text-[#3B4859]">{pkg.description}</p>
-
         <div className="my-5 h-px bg-[#0E2635]/10" />
 
         <ul className="space-y-3">

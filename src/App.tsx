@@ -42,23 +42,11 @@ export default function App() {
             </div>
 
             <div>
-              <div className="flex flex-wrap items-center gap-2 text-xs text-[#5B6778]">
-                <span className="font-semibold text-[#0E2635]">{CLIENT_BRAND.name}</span>
-                <span aria-hidden="true">·</span>
-                <span>{CLIENT_BRAND.location}</span>
-                <span aria-hidden="true">·</span>
-                <span>{CLIENT_BRAND.discipline}</span>
-              </div>
-
-              <h1 className="mt-0.5 text-xl md:text-2xl font-semibold tracking-tight text-[#0E2635]">
-                3-Month Growth Plan{' '}
-                <span className="font-serif italic font-medium text-[#7B6443] text-[1.35rem] md:text-[1.6rem]">
-                  — &ldquo;{CLIENT_BRAND.tagline}&rdquo;
-                </span>
+              <h1 className="text-xl md:text-2xl font-semibold tracking-tight text-[#0E2635]">
+                {CLIENT_BRAND.name}
               </h1>
-
-              <p className="mt-0.5 text-xs text-[#5B6778]">
-                {CLIENT_BRAND.specialties.join(' · ')}
+              <p className="mt-0.5 text-xs font-medium uppercase tracking-[0.12em] text-[#8A724E]">
+                3-Month Growth Plan
               </p>
             </div>
           </div>
