@@ -81,8 +81,8 @@ export function PackageCard({ pkg, delayMs = 0 }: PackageCardProps) {
 
         <div className="my-5 h-px bg-[#0E2635]/10" />
 
-        <ul className="space-y-3">
-          {pkg.deliverables.slice(0, 4).map((item) => (
+        <ul className="space-y-2.5">
+          {pkg.deliverables.map((item) => (
             <li
               key={item}
               className="flex items-start gap-2.5 text-sm text-[#1E2E3E] transition-transform duration-200 ease-out group-hover:translate-x-0.5"
@@ -97,7 +97,7 @@ export function PackageCard({ pkg, delayMs = 0 }: PackageCardProps) {
       <div className="relative z-10 mt-6 pt-4 border-t border-[#0E2635]/10 flex items-center justify-between gap-4">
         <span className="text-xs font-medium text-[#5B6778]">{pkg.outcomeMetric}</span>
         <span className="text-xs font-mono text-[#0E2635]/70 tabular-nums">
-          {pkg.id === 'website-seo' ? 'SEO Complimentary' : 'Meta Ads'}
+          {pkg.id === 'website-seo' ? 'Complimentary SEO' : 'Meta Ads'}
         </span>
       </div>
     </article>

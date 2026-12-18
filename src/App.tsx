@@ -105,8 +105,8 @@ export default function App() {
                 |
               </span>
               <span className="font-medium text-[#7B6443]">
-                After 3 months: If SEO continues, SEO is {formatInr(POST_PLAN_SEO_MONTHLY_INR)}/-
-                per month.
+                Optional SEO continuation from Month 4: {formatInr(POST_PLAN_SEO_MONTHLY_INR)}
+                /month.
               </span>
             </p>
 
